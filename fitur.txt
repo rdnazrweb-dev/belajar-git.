@@ -1,0 +1,2 @@
+Ini adalah latihan branch Git.
+Saya sedang belajar membuat branch baru.
